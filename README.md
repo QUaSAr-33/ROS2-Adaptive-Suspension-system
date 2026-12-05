@@ -61,7 +61,7 @@ ROS2-Adaptive-Suspension-System
 │   └── gazebo_simulation_suspension_system
 │
 ├── simulink
-│   └── AdaptiveSuspensionpid(1).slx
+│   └── AdaptiveSuspensionpid.slx
 │
 └── videos
 
